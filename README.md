@@ -74,5 +74,3 @@ By utilizing **Faster-Whisper's Large-v3-Turbo** and **Kokoro's** streaming arch
 This project is licensed under the Apache 2.0 License. All models used (Qwen, Whisper, Kokoro) are open-weight and permissible for local development.
 
 ---
-
-**Would you like me to help you write a specific "System Prompt" for your agent so it adopts a particular personality (e.g., a sarcastic lab assistant or a formal butler)?**
